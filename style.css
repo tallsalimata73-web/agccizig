@@ -1,0 +1,13 @@
+body{
+    background-color: white;
+    background-image: url(Image\ 2.jpg);
+}
+table{
+    text-align: center;
+    margin: auto;
+}
+a{
+    text-decoration: none;
+    color: rgb(16, 81, 194);
+    font-size: 25px;
+}
